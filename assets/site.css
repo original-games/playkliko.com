@@ -1,4 +1,4 @@
-/* playkliko.com: one stylesheet, no web fonts, no scripts. Colors come
+/* playkliko.com: one stylesheet, no web fonts; one small script, on /join/ only. Colors come
    from the Kliko owl: its night-blue feathers, its cream eyes, the orange
    puzzle piece. */
 
@@ -85,3 +85,14 @@ a:focus-visible { outline: 3px solid var(--orange-soft); outline-offset: 2px; bo
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 1.5rem; }
 .foot nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
 .foot a { color: var(--muted); }
+
+/* Join (/join/): the invite code large, and one button that opens the app */
+.join .lead-small { color: var(--muted); margin: 0 0 1.5rem; }
+.invite { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.25rem .5rem; }
+.invite[hidden] { display: none; }
+.invite .label { margin: 0; color: var(--muted); font-size: .95rem; }
+.invite .code { font-family: var(--round); font-weight: 800; font-size: clamp(1.6rem, 7vw, 2.2rem); line-height: 1.2; color: var(--night); margin: .25rem 0 1rem; overflow-wrap: anywhere; }
+.button { display: inline-block; padding: .8rem 1.4rem; border-radius: var(--radius); background: var(--orange); color: var(--paper); font-family: var(--round); font-weight: 800; font-size: 1.1rem; text-decoration: none; }
+.button:hover { background: var(--night); color: var(--cream); }
+.invite .hint { color: var(--muted); font-size: .95rem; }
+.stores { padding-left: 1.2rem; }

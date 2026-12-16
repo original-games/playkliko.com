@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the Kliko playtest</title>
+  <meta name="description" content="Your invitation to play Kliko before anyone else: open Kliko Playtest with your invite code.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://playkliko.com/join/">
+  <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#fdf8ee">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/kliko-owl-384.png" alt="" width="40" height="40">Kliko</a>
+      <nav aria-label="Main">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page wrap join">
+    <h1 id="hello">You’re invited to play Kliko</h1>
+    <p class="lead-small">Kliko is in private playtest: you play it before anyone else, and what you think shapes it.</p>
+
+    <!-- shown by join.js when the link carries a code -->
+    <section id="with-code" class="invite" hidden>
+      <p class="label">Your invite code</p>
+      <p id="code" class="code" aria-live="polite"></p>
+      <p><a id="open" class="button" href="kliko-playtest://join">Open Kliko Playtest</a></p>
+      <p class="hint">The button opens Kliko Playtest with your code filled in. If nothing happens, install it first (below), then come back to this page and press it again, or type the code when Kliko asks for it.</p>
+    </section>
+
+    <!-- shown when there is no code: the page was opened by hand, or without scripts -->
+    <section id="no-code" class="invite">
+      <p>Open this page from the link in your invitation and your code shows here. You can also type the code from your invitation when Kliko Playtest asks for it.</p>
+    </section>
+
+    <h2 id="install">Don’t have Kliko Playtest yet?</h2>
+    <ul class="stores">
+      <li><strong>iPhone or iPad:</strong> it comes through Apple’s TestFlight app. Your invitation has the link to install it.</li>
+      <li><strong>Android:</strong> it comes through Google Play’s testing program. Your invitation has the link to join it.</li>
+    </ul>
+
+    <h2 id="private">Your code stays private</h2>
+    <p>Your code and name are in the part of the link after “#”, which your browser never sends to us or anyone else. This page reads them on your phone only, to show them and to fill in the button. It keeps nothing and sets no cookies. What Kliko Playtest records once you start is in the <a href="/privacy/">Kliko Privacy Policy</a>.</p>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© 2026 <a href="https://aptixstudios.com/">Aptix Studios LLC</a></span>
+      <nav aria-label="Footer">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/delete/">Delete my data</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/join/join.js"></script>
+</body>
+</html>
